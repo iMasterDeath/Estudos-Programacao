@@ -11,7 +11,7 @@ function criaPessoa (nome, sobrenome, idade) {
 
 const pessoa1 = criaPessoa('Luiz', 'Eduardo', 25);
 const pessoa2 = criaPessoa('Maria', 'Gabriela', 26);
-const pessoa3 = criaPessoa('Cotoco', 'Rox', 21);
+const pessoa3 = criaPessoa('Cotoco', 'Rex', 21);
 const pessoa4 = criaPessoa('Irineu', 'Silva', 32);
 const pessoa5 = criaPessoa('Jose', 'Cunha', 45);
 console.log(pessoa1.nome, pessoa2.nome);

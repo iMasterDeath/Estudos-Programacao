@@ -11,7 +11,7 @@ function saudacao(nome) {
     return `Bom dia ${nome}!`
 }
 
-const variavel = saudacao('Luiz')
+const variavel = saudacao('Joao')
 console.log(variavel);
 
 // ---------------------------------------------------------------------
@@ -52,7 +52,7 @@ console.log(resultadi);
 
 // Funcao dentro de um variavel: (funcao anonima)
 
-const raiz = function (n) {
+const raiz1 = function (n) {
     return n ** 0.5;
 };
 

@@ -1,6 +1,6 @@
-const nome = 'Luiz';    // string
-const nome1 = "Luiz";   // string
-const nome2 = `Luiz`;   // string
+const nome = 'Irineu';    // string
+const nome1 = "Irineu";   // string
+const nome2 = `Irineu`;   // string
 const num1 = 10;    // number
 const num2 = 10.52; // number
 

@@ -34,7 +34,6 @@ console.log(num1 + num2)
 let contador = 1;
 contador++;
 console.log(contador);
-
 // ----------------------------------------------------------------------
 
 // Casos onde queira incrementar mais de um valor:
@@ -50,7 +49,7 @@ console.log(contadores);
 
 // NaN - Not a number
 const num3 = 10;
-const num4 = 'Luiz';
+const num4 = 'Joao';
 console.log(num3 * num4)
 
 // ----------------------------------------------------------------------
